@@ -87,7 +87,7 @@
             <dependency>
                 <groupId>com.google.code.gson</groupId>
                 <artifactId>gson</artifactId>
-                <version>2.10.1</version>
+                <version>2.15.0</version>
             </dependency>
 
             <dependency>
@@ -100,6 +100,19 @@
                 <groupId>com.payneteasy</groupId>
                 <artifactId>slf4j-stable</artifactId>
                 <version>1.0-5</version>
+            </dependency>
+
+            <!-- slf4j-stable brings logback 1.5.21; CVE-2026-19880 and CVE-2026-104721 are fixed only in 1.6.5 -->
+            <dependency>
+                <groupId>ch.qos.logback</groupId>
+                <artifactId>logback-classic</artifactId>
+                <version>1.6.5</version>
+            </dependency>
+
+            <dependency>
+                <groupId>ch.qos.logback</groupId>
+                <artifactId>logback-core</artifactId>
+                <version>1.6.5</version>
             </dependency>
 
         </dependencies>
